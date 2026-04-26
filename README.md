@@ -1,2 +1,20 @@
 # AI-Automation-LLM
-Developed an AI-powered student analytics system using Python to analyze survey data on mental health, lifestyle, and academic performance. Built a data pipeline for cleaning, transformation, and analysis using Pandas, applied correlation analysis, and integrated Ollama LLM to generate human-readable insights from statistical results.
+🧠 AI Automation – Student Analytics System
+📌 Overview
+
+AI-powered system built using Python to analyze student survey data on mental health, lifestyle, and academic performance. The project identifies patterns and relationships between psychological factors and GPA.
+
+⚙️ Features
+Data cleaning and preprocessing using Pandas
+Exploratory data analysis (EDA) on student dataset
+Correlation analysis between anxiety, depression, social media usage, and GPA
+AI-generated insights using local LLM (Ollama)
+End-to-end data analytics pipeline
+🛠️ Tech Stack
+
+Python, Pandas, NumPy, Ollama (Local LLM)
+
+📊 Outcome
+
+Provides data-driven insights into how lifestyle and mental health factors influence academic performance using AI-assisted analysis.
+
